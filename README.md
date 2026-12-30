@@ -1,6 +1,21 @@
 # GENESIS · 创世纪
 
+![GENESIS](showcase/cover.svg)
+
+[English](README.en.md) · [架构、开发与路线图](DEVELOPMENT.md) · [自动测试](https://github.com/wenjun-uni/genesis-globe/actions/workflows/checks.yml) · [操作动图](showcase/demo.gif) · [发布版本](https://github.com/wenjun-uni/genesis-globe/releases)
+
 在可旋转的地球上浏览历史指标，改变人口、技术、能源等假设，对比不同情景下的长期演化。
+
+![GENESIS · 示例画面](showcase/preview.png)
+
+<details>
+<summary>展开查看实际操作</summary>
+
+旋转地球并选择区域。示例使用本地历史数据，首次运行需自行重建。
+
+![展开查看实际操作](showcase/demo.gif)
+
+</details>
 
 ## 从源码运行
 
@@ -29,3 +44,11 @@ npm start
 ```
 
 生产预览位于 http://127.0.0.1:4178/ 。装有 Chrome 时可用 `npm run e2e` 测试地球交互。模型网关默认关闭。若自行配置 `GENESIS_PROVIDER`、`GENESIS_MODEL` 和 `GENESIS_KEY`，仅在本机进程设置。模型请求会把所选情景发送至所配置的服务。
+
+## 相关项目
+
+[GENESIS Lab](https://github.com/wenjun-uni/genesis-lab) · [Timeline 2030](https://github.com/wenjun-uni/timeline-2030) · [作品目录](https://github.com/wenjun-uni/wenjun-uni)
+
+## 许可范围
+
+本项目的原创代码采用 [MIT 许可](LICENSE)。上游代码、第三方数据、素材和商标分别遵循原有条款。
