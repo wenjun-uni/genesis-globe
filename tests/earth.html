@@ -1,0 +1,6 @@
+<!doctype html><link rel="icon" href="data:,"><body style="margin:0"><div id="root"></div><script type="module">
+import React from 'react';import {createRoot} from 'react-dom/client';import Globe from '../src/Globe.jsx'
+const root=createRoot(document.getElementById('root'));let props={reduce:true,countries:[{id:'CHN',name:'China',zh:'中国'}],selected:'WLD',borders:true,onSelect:id=>window.picked=id,onCoords:(lat,lon)=>window.coords=[lat,lon]}
+window.update=p=>root.render(React.createElement(Globe,Object.assign({},props,p)))
+update({})
+</script></body>
